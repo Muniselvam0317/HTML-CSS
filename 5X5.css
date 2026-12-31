@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.row1{
+    display: flex;
+}
+h1{
+    margin-left: 45%;
+}
+nav{
+    background-color: black;
+    color: beige;
+    padding: 15px;
+    
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 20%;
+}
+a{
+    text-decoration: none;
+    color: beige;
+}
+a:hover{
+    color: yellow;
+    cursor:pointer;
+}
+
+.col1{
+    margin:10px;
+}
+.col2{
+    margin:10px;
+}
+.col3{
+    margin:10px;
+}
+.col4{
+    margin:10px;
+}
+.col5{
+    margin:10px;
+}
+.row2{
+    display: flex;
+}
+.row3{
+    display: flex;
+}
+.row4{
+    display: flex;
+}
+.row5{
+    display: flex;
+}
+
+@media (max-width:425){
+    nav{
+        background-color: aquamarine;
+    }
+
+}

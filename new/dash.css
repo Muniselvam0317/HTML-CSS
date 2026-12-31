@@ -1,0 +1,27 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+table,th,td{
+    border-collapse: collapse;
+    border-width: 1px;
+    border-style: solid;
+    padding:10px;
+    margin-top: 5px;
+    margin-left: 4%;
+}
+.row1{
+    display:block;
+}
+
+.col2,ul,li{
+    margin-top: 5px;
+    margin-left: 2%;
+    text-align: justify;
+}
+h2,p{
+    margin-top:20px;
+}
+a{
+    text-align: center;
+}

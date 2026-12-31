@@ -1,0 +1,25 @@
+*{
+    padding: 0px;
+    margin:0px;
+}
+body{
+    background-color: beige;
+}
+.c1{
+    display: inline-block;
+    background-color: gray;
+    margin-left:35% ;
+    margin-top: 15%;
+    padding:100px;
+    text-align: center;
+}
+.c1:hover{
+    color: yellow;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: white;
+}

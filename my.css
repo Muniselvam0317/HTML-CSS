@@ -1,0 +1,17 @@
+ul{
+    list-style-type: none;
+    background-color: black;
+    overflow: hidden;
+}
+li{
+    float:left;
+}
+li,a{
+    color: bisque;
+    padding: 15px;
+    display: block;
+}
+li,a:hover{
+    cursor: pointer;
+    color: yellow;
+}

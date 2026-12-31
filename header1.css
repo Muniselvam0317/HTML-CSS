@@ -1,0 +1,45 @@
+ul{
+    list-style-type: none;
+    background-color: blue;
+    overflow: hidden;
+    text-align: center;
+}
+li{
+    float: left;
+}
+li,a{
+    padding:30px;
+    color:white;
+    text-decoration:none;
+    display: block;
+}
+a:hover{
+   color: black;
+}
+.row1{
+    display:flex;
+}
+.col3{
+    margin-top: 10px;
+    padding-left: 7%;
+    text-align: center;
+    color:black;
+}
+.col4{
+    padding-left: 7%;
+}
+.col4 a{
+    color: black;
+}
+.col4 a:hover{
+    color:white;
+}
+.col4 a i{
+    color: black;
+}
+.col4 a i:hover{
+    color: white;
+}
+Footer{
+    background-color: gray;
+}
